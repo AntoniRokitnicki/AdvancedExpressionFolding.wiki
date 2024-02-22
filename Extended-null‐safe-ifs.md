@@ -8,7 +8,7 @@ example Structural Searches:
 ![Screenshot 2024-02-22 at 17 04 37](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/assets/3055326/ce93188e-72bf-4a5b-8bff-cc6fb8fb3c76)
 
 
-`$Instance$ != null && !$Instance$.$MethodCall$()`
+`$Instance$ != null && $Instance$.$MethodCall$()`
 
 ![Screenshot 2024-02-22 at 17 08 09](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/assets/3055326/3eb6192c-b69e-4841-b28f-8edae3a95636)
 
