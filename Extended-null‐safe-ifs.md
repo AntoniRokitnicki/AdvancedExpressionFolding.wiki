@@ -13,3 +13,7 @@ example Structural Searches:
 ![Screenshot 2024-02-22 at 17 08 09](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/assets/3055326/3eb6192c-b69e-4841-b28f-8edae3a95636)
 
 
+
+example file:
+[https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/master/test/data/IfNullSafeData.java](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/master/test/data/IfNullSafeData.java)
+
