@@ -1,1 +1,1 @@
-![Screenshot 2024-02-28 at 21 26 44](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/assets/3055326/9b1a3947-8200-4f91-9bfe-5dd26ddf6fe2)
+![Screenshot 2024-03-09 at 17 20 23](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/assets/3055326/948c1f47-9185-4b7c-a8d0-d72f3d064fa5)
