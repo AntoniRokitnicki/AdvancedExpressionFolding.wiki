@@ -1,4 +1,5 @@
-![Screenshot 2024-02-17 at 18 22 17](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/assets/3055326/5df04789-9ff9-4f57-a08a-a350e5ce040f)
+
+![Screenshot 2024-03-10 at 15 29 14](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/assets/3055326/56aa2dbb-0aa1-4143-a296-801ffb0668cd)
 
 
 example Structural Searches:
