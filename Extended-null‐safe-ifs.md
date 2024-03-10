@@ -15,8 +15,7 @@ example Structural Searches:
 
 
 
-example file:
 
+[example file](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/master/test/data/IfNullSafeData.java)
 
-[https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/master/test/data/IfNullSafeData.java](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/master/test/data/IfNullSafeData.java)
-
+[folded](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/master/testData/IfNullSafeData-folded.java)
