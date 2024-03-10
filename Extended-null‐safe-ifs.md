@@ -2,7 +2,7 @@
 ![Screenshot 2024-03-10 at 15 29 14](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/assets/3055326/56aa2dbb-0aa1-4143-a296-801ffb0668cd)
 
 
-example Structural Searches:
+## example Structural Searches
 
 `$Instance$ != null && $Instance$.$MethodCall$() != null`
 
@@ -14,7 +14,7 @@ example Structural Searches:
 ![Screenshot 2024-02-22 at 17 08 09](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/assets/3055326/3eb6192c-b69e-4841-b28f-8edae3a95636)
 
 
-
+## example
 
 [example file](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/master/test/data/IfNullSafeData.java)
 
