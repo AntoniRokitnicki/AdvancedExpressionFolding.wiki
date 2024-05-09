@@ -1,12 +1,13 @@
 [video](https://www.youtube.com/watch?v=dKMWL3YJacU)
 
-#### annotations
+#### annotations:
 `@Data,@Getter,@Setter,@EqualsAndHashCode,@ToString`
 
 also
 `@Serial,@Equals,@HashCode`
 
 Annotations marked with a star suffix indicate partial implementation. 
+
 For instance, `@ToString*` suggests that not all fields are utilized in the toString method.
 
 #### example:
