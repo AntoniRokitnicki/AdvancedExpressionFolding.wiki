@@ -8,7 +8,7 @@ also
 
 Annotations marked with a star suffix indicate partial implementation. 
 
-For instance, `@ToString*` suggests that not all fields are utilized in the toString method.
+For instance, `@ToString*` suggests that not all fields are utilized in the `toString` method.
 
 #### example:
 
