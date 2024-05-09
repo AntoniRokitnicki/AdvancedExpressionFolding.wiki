@@ -9,4 +9,4 @@
 
 [example file](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/master/examples/data/LombokTestData.java)
 
-[folded](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/master/testData/LombokTestData.java)
+[folded](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/master/testData/LombokTestData-folded.java)
