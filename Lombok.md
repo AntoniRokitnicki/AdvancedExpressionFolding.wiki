@@ -10,6 +10,10 @@ Annotations marked with a star suffix indicate partial implementation.
 
 For instance, `@ToString*` suggests that not all fields are utilized in the `toString` method.
 
+## dirty
+Since v1.0.52
+Field level `@Getter` & `@Setter`. If method is doing something more that it should it's marked as dirty with `@Getter(dirty)` & `@Setter(dirty)`
+
 #### example:
 
 [example file](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/master/examples/data/LombokTestData.java)
