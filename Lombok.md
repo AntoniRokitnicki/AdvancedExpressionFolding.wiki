@@ -20,4 +20,4 @@ Field level `@Getter` & `@Setter`. If method is doing something more that it sho
 
 [folded](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/master/testData/LombokTestData-folded.java)
 
-![lombok1](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/assets/3055326/37e8e683-ee07-45a8-b4f4-90ce0fee8108)
+![lombok-old](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/assets/3055326/37e8e683-ee07-45a8-b4f4-90ce0fee8108)
