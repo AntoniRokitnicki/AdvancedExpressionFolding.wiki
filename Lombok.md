@@ -12,7 +12,7 @@ For instance, `@ToString*` suggests that not all fields are utilized in the `toS
 
 ## dirty
 Since v1.0.52
-Field level `@Getter` & `@Setter`. If method is doing something more that it should it's marked as dirty with `@Getter(dirty)` & `@Setter(dirty)`
+Field level `@Getter` & `@Setter`. If method is doing something more that it should it's marked as dirty with `@Getter(dirty)` & `@Setter(dirty)`.
 
 #### example:
 
