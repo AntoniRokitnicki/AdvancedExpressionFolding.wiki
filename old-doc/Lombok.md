@@ -18,6 +18,6 @@ Field level `@Getter` & `@Setter`. If method is doing something more that it sho
 
 [example file](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/master/examples/data/LombokTestData.java)
 
-[folded](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/master/testData/LombokTestData-folded.java)
+[folded](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/master/folded/LombokTestData-folded.java)
 
 ![lombok-old](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/assets/3055326/37e8e683-ee07-45a8-b4f4-90ce0fee8108)
