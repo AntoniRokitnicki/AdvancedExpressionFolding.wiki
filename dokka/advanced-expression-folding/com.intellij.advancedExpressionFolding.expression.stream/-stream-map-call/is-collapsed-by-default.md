@@ -1,0 +1,6 @@
+//[advanced-expression-folding](../../../index.md)/[com.intellij.advancedExpressionFolding.expression.stream](../index.md)/[StreamMapCall](index.md)/[isCollapsedByDefault](is-collapsed-by-default.md)
+
+# isCollapsedByDefault
+
+[main]\
+open fun [isCollapsedByDefault](is-collapsed-by-default.md)(): [Boolean](https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-boolean/index.html)
