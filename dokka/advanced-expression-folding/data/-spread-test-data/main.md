@@ -1,0 +1,6 @@
+//[advanced-expression-folding](../../../index.md)/[data](../index.md)/[SpreadTestData](index.md)/[main](main.md)
+
+# main
+
+[testData]\
+open fun [main](main.md)(stream: [Stream](https://docs.oracle.com/javase/8/docs/api/java/util/stream/Stream.html)&lt;SpreadTestData.Data&gt;, data: SpreadTestData.Data, list: [List](https://docs.oracle.com/javase/8/docs/api/java/util/List.html)&lt;SpreadTestData.Data&gt;)
