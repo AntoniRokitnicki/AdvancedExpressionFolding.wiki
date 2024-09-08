@@ -255,3 +255,119 @@ public class LogExample {
 }
 ```
 
+9. @Builder with @AllArgsConstructor:
+```java
+@Builder
+@AllArgsConstructor
+public class BuilderAllArgsExample {
+    private String name;
+    private int age;
+}
+```
+This folds:
+```java
+public class BuilderAllArgsExample {
+    private String name;
+    private int age;
+
+    public BuilderAllArgsExample(String name, int age) {
+        this.name = name;
+        this.age = age;
+    }
+
+    public static BuilderAllArgsExampleBuilder builder() {
+        return new BuilderAllArgsExampleBuilder();
+    }
+
+    public static class BuilderAllArgsExampleBuilder {
+        private String name;
+        private int age;
+
+        BuilderAllArgsExampleBuilder() {
+        }
+
+        public BuilderAllArgsExampleBuilder name(String name) {
+            this.name = name;
+            return this;
+        }
+
+        public BuilderAllArgsExampleBuilder age(int age) {
+            this.age = age;
+            return this;
+        }
+
+        public BuilderAllArgsExample build() {
+            return new BuilderAllArgsExample(name, age);
+        }
+
+        public String toString() {
+            return "BuilderAllArgsExample.BuilderAllArgsExampleBuilder(name=" + this.name + ", age=" + this.age + ")";
+        }
+    }
+}
+```
+
+10. @Getter(lazy=true):
+```java
+public class LazyGetterExample {
+    @Getter(lazy=true)
+    private final double[] extremelyExpensiveOperation = calculateExtreme();
+
+    private double[] calculateExtreme() {
+        // Expensive operation here
+    }
+}
+```
+This folds:
+```java
+public class LazyGetterExample {
+    private final java.util.concurrent.AtomicReference<java.lang.Object> extremelyExpensiveOperation = new java.util.concurrent.AtomicReference<>();
+
+    public double[] getExtremelyExpensiveOperation() {
+        java.lang.Object value = this.extremelyExpensiveOperation.get();
+        if (value == null) {
+            synchronized(this.extremelyExpensiveOperation) {
+                value = this.extremelyExpensiveOperation.get();
+                if (value == null) {
+                    final double[] actualValue = calculateExtreme();
+                    value = actualValue == null ? this.extremelyExpensiveOperation : actualValue;
+                    this.extremelyExpensiveOperation.set(value);
+                }
+            }
+        }
+        return (double[]) (value == this.extremelyExpensiveOperation ? null : value);
+    }
+
+    private double[] calculateExtreme() {
+        // Expensive operation here
+    }
+}
+```
+
+11. @EqualsAndHashCode(callSuper = true):
+```java
+@EqualsAndHashCode(callSuper = true)
+public class ChildClass extends ParentClass {
+    private String childField;
+}
+```
+This folds:
+```java
+public class ChildClass extends ParentClass {
+    private String childField;
+
+    @Override
+    public boolean equals(Object o) {
+        if (this == o) return true;
+        if (!(o instanceof ChildClass)) return false;
+        if (!super.equals(o)) return false;
+        ChildClass that = (ChildClass) o;
+        return Objects.equals(childField, that.childField);
+    }
+
+    @Override
+    public int hashCode() {
+        return Objects.hash(super.hashCode(), childField);
+    }
+}
+```
