@@ -269,9 +269,140 @@ LombokTestData-folded.java:
 ```
 
 ### @Value
+Folds immutable class implementation (final fields, private constructor, getters, equals, hashCode, and toString) into a single annotation.
+
+LombokTestData.java:
+```java
+public static class ValueArgs {
+    private final String field1;
+    private final int field2;
+    private final boolean field3;
+    
+    public ValueArgs(String field1, int field2, boolean field3) {
+        this.field1 = field1;
+        this.field2 = field2;
+        this.field3 = field3;
+    }
+    
+    public String getField1() {
+        return field1;
+    }
+    
+    public int getField2() {
+        return field2;
+    }
+    
+    public boolean isField3() {
+        return field3;
+    }
+    
+    @Override
+    public boolean equals(Object o) {
+        if (this == o) return true;
+        if (o == null || getClass() != o.getClass()) return false;
+        ValueArgs valueArgs = (ValueArgs) o;
+        if (field2 != valueArgs.field2) return false;
+        if (field3 != valueArgs.field3) return false;
+        return field1 != null ? field1.equals(valueArgs.field1) : valueArgs.field1 == null;
+    }
+    
+    @Override
+    public int hashCode() {
+        int result = field1 != null ? field1.hashCode() : 0;
+        result = 31 * result + field2;
+        result = 31 * result + (field3 ? 1 : 0);
+        return result;
+    }
+
+    @Override
+    public String toString() {
+        return "ValueArgs{" +
+                "field1='" + field1 + '\'' +
+                ", field2=" + field2 +
+                ", field3=" + field3 +
+                '}';
+    }
+}
+```
+
+LombokTestData-folded.java:
+```java
+@Value public static class ValueArgs {
+    private final String field1;
+    private final int field2;
+    private final boolean field3;
+}
+```
+
 ### @NoArgsConstructor
+Folds no-argument constructor implementation into an annotation.
+
+LombokTestData.java:
+```java
+public class NoArgsConstructor {
+    public NoArgsConstructor() {
+    }
+}
+```
+
+LombokTestData-folded.java:
+```java
+@NoArgsConstructor public class NoArgsConstructor {
+}
+```
+
 ### @AllArgsConstructor
+Folds all-arguments constructor implementation into an annotation.
+
+LombokTestData.java:
+```java
+public static class AllArgs {
+    private String field1;
+    private int field2;
+    private boolean field3;
+    public AllArgs(String field1, int field2, boolean field3) {
+        this.field1 = field1;
+        this.field2 = field2;
+        this.field3 = field3;
+    }
+}
+```
+
+LombokTestData-folded.java:
+```java
+@AllArgsConstructor public static class AllArgs {
+    private String field1;
+    private int field2;
+    private boolean field3;
+}
+```
+
 ### @RequiredArgsConstructor
+Folds constructor implementation for final fields into an annotation.
+
+LombokTestData.java:
+```java
+public static class RequiredArgs {
+    private final String field1;
+    private final int field2;
+    private final boolean field3;
+
+    public RequiredArgs(String field1, int field2, boolean field3) {
+        this.field1 = field1;
+        this.field2 = field2;
+        this.field3 = field3;
+    }
+}
+```
+
+LombokTestData-folded.java:
+```java
+@RequiredArgsConstructor public static class RequiredArgs {
+    private final String field1;
+    private final int field2;
+    private final boolean field3;
+}
+```
 ### @Log
 ### @Constructor
 ### @LightValue
