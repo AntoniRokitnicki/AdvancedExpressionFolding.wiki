@@ -403,7 +403,135 @@ LombokTestData-folded.java:
     private final boolean field3;
 }
 ```
-### @Log
-### @Constructor
-### @LightValue
 
+### @Log
+Folds logger field declaration into an annotation.
+
+LombokTestData.java:
+```java
+public class LogJava {
+    Logger log = Logger.getLogger("LogAnnotation.class");
+}
+```
+
+LombokTestData-folded.java:
+```java
+@Log public class LogJava {
+}
+```
+
+### @Constructor
+Specifies custom constructors to be generated. This is used in combination with other annotations.
+
+LombokTestData.java:
+```java
+public class FiveConstructors {
+    private int field1;
+    private String field2;
+    private double field3;
+    private boolean field4;
+    public FiveConstructors() {
+    }
+    public FiveConstructors(int field1) {
+        this.field1 = field1;
+    }
+    public FiveConstructors(int field1, String field2) {
+        this.field1 = field1;
+        this.field2 = field2;
+    }
+    public FiveConstructors(int field1, String field2, double field3) {
+        this.field1 = field1;
+        this.field2 = field2;
+        this.field3 = field3;
+    }
+    public FiveConstructors(int field1, String field2, double field3, boolean field4) {
+        this.field1 = field1;
+        this.field2 = field2;
+        this.field3 = field3;
+        this.field4 = field4;
+    }
+}
+```
+
+LombokTestData-folded.java:
+```java
+@NoArgsConstructor @AllArgsConstructor public class FiveConstructors {
+    @Constructor(2-1) @Constructor(3-1) @Constructor(4-1) private int field1;
+    @Constructor(3-2) @Constructor(4-2) private String field2;
+    @Constructor(4-3) private double field3;
+    private boolean field4;
+}
+```
+
+### @LightValue
+This seems to be a custom annotation not present in standard Lombok. It appears to create an immutable class without equals and hashCode methods.
+
+LombokTestData.java:
+```java
+public static class ValueWihhoutEqualsAndHashcode {
+    private final String field1;
+    private final int field2;
+    private final boolean field3;
+    public ValueWihhoutEqualsAndHashcode(String field1, int field2, boolean field3) {
+        this.field1 = field1;
+        this.field2 = field2;
+        this.field3 = field3;
+    }
+    public String getField1() {
+        return field1;
+    }
+    public int getField2() {
+        return field2;
+    }
+    public boolean isField3() {
+        return field3;
+    }
+}
+```
+
+LombokTestData-folded.java:
+```java
+@LightValue public static class ValueWihhoutEqualsAndHashcode {
+    private final String field1;
+    private final int field2;
+    private final boolean field3;
+}
+```
+
+### Field-level annotations
+Some annotations can be applied at the field level to generate methods for specific fields only.
+
+LombokTestData.java:
+```java
+class FieldLevelNotFinalNotValue {
+    private String name;
+    private String ignored;
+
+    public String getName() {
+        return name;
+    }
+
+    @Override
+    public final boolean equals(Object o) {
+        if (this == o) return true;
+        if (!(o instanceof FieldLevelData)) return false;
+        FieldLevelData that = (FieldLevelData) o;
+        return Objects.equals(name, that.name);
+    }
+
+    @Override
+    public int hashCode() {
+        return Objects.hashCode(name);
+    }
+}
+```
+
+LombokTestData-folded.java:
+```java
+class FieldLevelNotFinalNotValue {
+    @Getter @EqualsAndHashCode private String name;
+    private String ignored;
+}
+```
+
+These examples demonstrate how the Lombok Emulator & Validator folds standard Java code into Lombok-style annotations, providing a more concise representation of the same functionality.
