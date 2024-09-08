@@ -1,4 +1,0 @@
-@ConstTestData
-#### example:
-[example file](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/master/examples/data/ConstTestData.java)
-[folded](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/master/folded/ConstTestData-folded.java)
