@@ -1,5 +1,9 @@
 [video](https://www.youtube.com/watch?v=dKMWL3YJacU)
 
+#### dirty (TODO)
+Since v1.0.52
+Field level `@Getter` & `@Setter`. If method is doing something more that it should it's marked as dirty with `@Getter(dirty)` & `@Setter(dirty)`.
+
 
 ### @Builder
 Folds a builder pattern implementation into a single annotation.
@@ -31,11 +35,6 @@ LombokTestData-folded.java:
 ### @Getter
 Folds getter methods into a single annotation.
 
-#### dirty
-Since v1.0.52
-Field level `@Getter` & `@Setter`. If method is doing something more that it should it's marked as dirty with `@Getter(dirty)` & `@Setter(dirty)`.
-
-
 LombokTestData.java:
 ```java
 public class LombokGetters {
@@ -62,11 +61,6 @@ LombokTestData-folded.java:
 
 ### @Setter
 Folds setter methods into a single annotation.
-
-#### dirty
-Since v1.0.52
-Field level `@Getter` & `@Setter`. If method is doing something more that it should it's marked as dirty with `@Getter(dirty)` & `@Setter(dirty)`.
-
 
 LombokTestData.java:
 ```java
