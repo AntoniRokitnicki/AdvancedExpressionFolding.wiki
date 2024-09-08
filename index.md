@@ -144,4 +144,59 @@ Removes semicolons in read-only files.
 Applies folding to test data in diff views.
 
 ## Simplify * static final to const
-Represents static final fields as constants
+Represents static final fields as constants.
+- [Example](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/master/examples/data/ConstTestData.java)
+- [Folded](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/master/folded/ConstTestData-folded.java)
+
+## Simplify @NotNull to Type!! and @Nullable to Type?
+Represents @NotNull and @Nullable annotations using Kotlin-style syntax.
+- [Annotations Example](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/master/examples/data/NullableAnnotationTestData.java)
+- [Annotations Folded](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/master/folded/NullableAnnotationTestData-folded.java)
+- [checkNotNull Example](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/master/examples/data/NullableAnnotationCheckNotNullTestData.java)
+- [checkNotNull Folded](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/master/folded/NullableAnnotationCheckNotNullTestData-folded.java)
+
+## Remove the 'final' modifier from all elements except fields
+Removes the 'final' modifier from all elements except fields.
+- [Example](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/master/examples/data/FinalRemovalTestData.java)
+- [Folded](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/master/folded/FinalRemovalTestData-folded.java)
+
+## Replace the 'final' modifier with 🔒
+Replaces the 'final' modifier with a lock emoji.
+- [Example](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/master/examples/data/FinalEmojiTestData.java)
+- [Folded](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/master/folded/FinalEmojiTestData-folded.java)
+
+## Don't fold lombok dirty getters/setters
+Prevents folding of Lombok-generated getters and setters that have been modified.
+- [Example](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/master/examples/data/LombokDirtyOffTestData.java)
+- [Folded](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/master/folded/LombokDirtyOffTestData-folded.java)
+
+## Single-Expression Function
+Simplifies single-expression functions.
+- [Example](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/master/examples/data/ExpressionFuncTestData.java)
+- [Folded](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/master/folded/ExpressionFuncTestData-folded.java)
+
+## Dynamic names for methods based on $user.home/dynamic-ajf2.toml
+Applies dynamic naming to methods based on a configuration file.
+- [Example](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/master/examples/data/DynamicTestData.java)
+- [Folded](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/master/folded/DynamicTestData-folded.java)
+
+## BigDecimal, BigInteger and Math
+Simplifies operations involving BigDecimal, BigInteger, and Math functions.
+- [Example](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/master/examples/data/ArithmeticExpressionsTestData.java)
+- [Folded](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/master/folded/ArithmeticExpressionsTestData-folded.java)
+
+## Emojify code
+Replaces certain code elements with emojis.
+- [Example](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/master/examples/data/EmojifyTestData.java)
+- [Folded](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/master/folded/EmojifyTestData-folded.java)
+
+## Converts
+Applies conversions to interface extension properties.
+- [Example](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/master/examples/data/InterfaceExtensionPropertiesTestData.java)
+- [Folded](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/master/folded/InterfaceExtensionPropertiesTestData-folded.java)
+
+## Memory improvements (experimental)
+Enables experimental memory improvement features.
+
+## Experimental features
+Enables other experimental features.
