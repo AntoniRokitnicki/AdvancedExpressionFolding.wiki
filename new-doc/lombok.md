@@ -469,6 +469,16 @@ LombokTestData-folded.java:
 }
 ```
 
+also:
+```
+        @NoArgsConstructor @AllArgsConstructor public class FiveConstructorsMod {
+            @Constructor(2-1,private) @Constructor(3-1,default) @Constructor(4-1,protected) private int field1;
+            @Constructor(3-2,default) @Constructor(4-2,protected) private String field2;
+            @Constructor(4-3,protected) private double field3;
+            private boolean field4;
+        }
+```
+
 ### @LightValue
 This seems to be a custom annotation not present in standard Lombok. It appears to create an immutable class without equals and hashCode methods.
 
