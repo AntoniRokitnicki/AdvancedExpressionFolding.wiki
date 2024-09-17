@@ -469,7 +469,7 @@ LombokTestData-folded.java:
 }
 ```
 
-also:
+modifier support:
 ```java
 @NoArgsConstructor @AllArgsConstructor public class FiveConstructorsMod {
     @Constructor(2-1,private) @Constructor(3-1,default) @Constructor(4-1,protected) private int field1;
