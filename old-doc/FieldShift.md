@@ -1,3 +1,7 @@
+[video](https://youtu.be/qANBuozPpvM)
+![short-fieldshift-Nagraniezekranu2024-09-29o15 34 51-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/1e314518-72a3-445f-a966-e13608a3c678)
+
+
 ## for assignments
 
 ![Screenshot 2024-03-03 at 20 26 12](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/assets/3055326/9b44c642-0edf-408f-98f2-5eae06b1216b)
