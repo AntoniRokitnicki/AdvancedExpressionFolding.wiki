@@ -1,3 +1,9 @@
+new video:
+Nagranie z ekranu 2024 09 29 o 15 20 26
+
+
+
+old video:
 [video](https://www.youtube.com/watch?v=dKMWL3YJacU)
 
 #### dirty (TODO)
