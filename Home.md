@@ -236,3 +236,21 @@ Replaces certain code elements with emojis.
 Applies conversions to interface extension properties.
 - [Example](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/main/examples/data/InterfaceExtensionPropertiesTestData.java)
 - [Folded](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/main/folded/InterfaceExtensionPropertiesTestData-folded.java)
+
+## patternMatchingInstanceof
+### Pattern Matching for `instanceof` (JEP 394)
+Applies pattern matching to `instanceof` checks for more concise and readable code.
+- [Example](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/main/examples/data/PatternMatchingInstanceofTestData.java)
+- [Folded](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/main/folded/PatternMatchingInstanceofTestData-folded.java)
+
+## summaryParentOverride
+### Displays a folded summary of overridden methods from parent classes and interfaces
+Provides a concise view of inherited method overrides, reducing redundant code duplication.
+- [Example](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/main/examples/data/SummaryParentOverrideTestData.java)
+- [Folded](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/main/folded/SummaryParentOverrideTestData-folded.java)
+
+## constructorReferenceNotation
+### Constructor reference notation `::new` and compact field initialization
+Simplifies constructor references and inline field initialization for cleaner, more readable code.
+- [Example](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/main/examples/data/ConstructorReferenceNotationTestData.java)
+- [Folded](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/main/folded/ConstructorReferenceNotationTestData-folded.java)
