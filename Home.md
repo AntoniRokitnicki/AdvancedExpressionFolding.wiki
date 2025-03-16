@@ -251,7 +251,7 @@ Provides a concise view of inherited method overrides, reducing redundant code d
 
 ## constructorReferenceNotation
 ### Constructor reference notation `::new` and compact field initialization
-Simplifies constructor references and inline field initialization for cleaner, more readable code.
+Simplifies constructor references and inline field initialization.
 - [Example](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/main/examples/data/ConstructorReferenceNotationTestData.java)
 - [Folded](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/main/folded/ConstructorReferenceNotationTestData-folded.java)
 
