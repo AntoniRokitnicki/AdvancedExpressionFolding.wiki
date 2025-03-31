@@ -6,3 +6,7 @@
 ## for assignments
 
 ![Screenshot 2024-03-03 at 20 26 12](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/assets/3055326/9b44c642-0edf-408f-98f2-5eae06b1216b)
+
+
+## defensive copy support
+![Screenshot 2025-03-31 at 20 39 42](https://github.com/user-attachments/assets/25ef4342-a83d-44f1-9af5-ef2fb83de0fb)
