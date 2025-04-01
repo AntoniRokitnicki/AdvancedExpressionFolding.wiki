@@ -7,7 +7,7 @@ new video:
 old video:
 [video](https://www.youtube.com/watch?v=dKMWL3YJacU)
 
-#### dirty (TODO)
+#### dirty
 Since v1.0.52
 Field level `@Getter` & `@Setter`. If method is doing something more that it should it's marked as dirty with `@Getter(dirty)` & `@Setter(dirty)`.
 
