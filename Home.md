@@ -202,6 +202,12 @@ Prevents folding of Lombok-generated getters and setters that have been modified
 - [Example](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/main/examples/data/LombokDirtyOffTestData.java)
 - [Folded](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/main/folded/LombokDirtyOffTestData-folded.java)
 
+## lombokPatternOff
+### Pattern to turn off Lombok folding
+Prevents all Lombok folding on classes matching the pattern
+- [Example](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/main/examples/data/LombokPatternOffTestData.java)
+- [Folded](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/main/folded/LombokPatternOffTestData-folded.java)
+
 ## expressionFunc
 ### Single-Expression Function
 Simplifies single-expression functions.
