@@ -204,7 +204,7 @@ Prevents folding of Lombok-generated getters and setters that have been modified
 
 ## lombokPatternOff
 ### Pattern to turn off Lombok folding
-Prevents all Lombok folding on classes matching the pattern
+Prevents all Lombok folding for classes matching the pattern
 - [Example](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/main/examples/data/LombokPatternOffTestData.java)
 - [Folded](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/main/folded/LombokPatternOffTestData-folded.java)
 
