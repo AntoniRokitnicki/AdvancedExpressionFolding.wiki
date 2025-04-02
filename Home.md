@@ -169,11 +169,6 @@ Removes semicolons in read-only files.
 - [Example](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/main/examples/data/SemicolonTestData.java)
 - [Folded](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/main/folded/SemicolonTestData-folded.java)
 
-## testDataFoldingDiff
-### Folding of testData in diff
-Applies folding to test data in diff views.
-- [Documentation](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/wiki/Folding-of-testData-in-diff)
-
 ## const
 ### Simplify * static final to const
 Represents static final fields as constants.
