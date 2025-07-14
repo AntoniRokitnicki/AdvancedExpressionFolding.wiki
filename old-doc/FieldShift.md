@@ -14,4 +14,5 @@
 ![Screenshot 2025-03-31 at 20 40 54](https://github.com/user-attachments/assets/52b5d9b8-afed-4310-a309-8f4016433540)
 
 ## Preconditions.checkNotNull
+<img width="1407" height="382" alt="checkNotNull" src="https://github.com/user-attachments/assets/345f1c8d-3487-49b7-a384-f5875dd69458" />
 
