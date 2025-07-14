@@ -1,4 +1,7 @@
 ### @Main
+
+https://github.com/user-attachments/assets/53ad15ef-2c32-4fe4-a857-d36114d020aa
+
 Generates a main method for quick testing of any method through pseudo-annotation code completion.
 
 #### How it works:
