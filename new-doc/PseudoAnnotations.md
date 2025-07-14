@@ -1,8 +1,8 @@
 ### @Main
 
-https://github.com/user-attachments/assets/53ad15ef-2c32-4fe4-a857-d36114d020aa
-
 Generates a main method for quick testing of any method through pseudo-annotation code completion.
+
+https://github.com/user-attachments/assets/53ad15ef-2c32-4fe4-a857-d36114d020aa
 
 #### How it works:
 1. **Completion trigger**: Type `@Main` above any method to see completion suggestion
