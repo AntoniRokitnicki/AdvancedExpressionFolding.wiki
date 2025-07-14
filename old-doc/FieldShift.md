@@ -12,3 +12,6 @@
 ![Screenshot 2025-03-31 at 20 39 42](https://github.com/user-attachments/assets/25ef4342-a83d-44f1-9af5-ef2fb83de0fb)
 
 ![Screenshot 2025-03-31 at 20 40 54](https://github.com/user-attachments/assets/52b5d9b8-afed-4310-a309-8f4016433540)
+
+## Preconditions.checkNotNull
+
