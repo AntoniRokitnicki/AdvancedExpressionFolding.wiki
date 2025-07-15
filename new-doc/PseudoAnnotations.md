@@ -59,7 +59,7 @@ public class Calculator {
 - **Annotation removal**: The `@Main` pseudo-annotation is removed after generation
 - **Formatting**: Adds proper spacing between constructor and method parameters
 
-#### Constructor example:
+#### Code example:
 ```java
 public class Person {
     private String name;
