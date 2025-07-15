@@ -14,51 +14,6 @@ https://github.com/user-attachments/assets/53ad15ef-2c32-4fe4-a857-d36114d020aa
    - **Instance method**: Creates instance first, then calls method
    - **Non-void return**: Wraps call in `System.out.println()`
 
-#### Example usage:
-
-Before (regular method):
-```java
-public class Calculator {
-    public int add(int a, int b) {
-        return a + b;
-    }
-}
-```
-
-After typing `@Main` and accepting completion:
-```java
-public class Calculator {
-    public static void main(String[] args) {
-        int a = 0;
-        int b = 0;
-        System.out.println(new Calculator().add(a, b));
-    }
-    
-    public int add(int a, int b) {
-        return a + b;
-    }
-}
-```
-
-#### Parameter defaults:
-- `int`, `long`, `byte`, `short` → `0`
-- `boolean` → `false`
-- `char` → `'\0'`
-- `float` → `0.0f`
-- `double` → `0.0`
-- `String` and objects → `null`
-- `java.util.Date` → `new java.util.Date()`
-- `java.time.LocalDate` → `LocalDate.now()`
-- `java.time.LocalDateTime` → `LocalDateTime.now()`
-- `java.time.ZonedDateTime` → `ZonedDateTime.now()`
-- Varargs → empty arrays (`new Type[]{}`)
-
-#### Smart behavior:
-- **Instance methods**: If the containing class has a constructor with parameters, those are also generated as variables
-- **Cleanup**: Removes any existing main method before generating new one
-- **Annotation removal**: The `@Main` pseudo-annotation is removed after generation
-- **Formatting**: Adds proper spacing between constructor and method parameters
-
 #### Code example:
 ```java
 public class Person {
@@ -95,6 +50,25 @@ public class Person {
     }
 }
 ```
+
+#### Parameter defaults:
+- `int`, `long`, `byte`, `short` → `0`
+- `boolean` → `false`
+- `char` → `'\0'`
+- `float` → `0.0f`
+- `double` → `0.0`
+- `String` and objects → `null`
+- `java.util.Date` → `new java.util.Date()`
+- `java.time.LocalDate` → `LocalDate.now()`
+- `java.time.LocalDateTime` → `LocalDateTime.now()`
+- `java.time.ZonedDateTime` → `ZonedDateTime.now()`
+- Varargs → empty arrays (`new Type[]{}`)
+
+#### Smart behavior:
+- **Instance methods**: If the containing class has a constructor with parameters, those are also generated as variables
+- **Cleanup**: Removes any existing main method before generating new one
+- **Annotation removal**: The `@Main` pseudo-annotation is removed after generation
+- **Formatting**: Adds proper spacing between constructor and method parameters
 
 #### Notes:
 - This is a development-time convenience feature, not a real annotation
