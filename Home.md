@@ -277,6 +277,18 @@ Provides pseudo-annotations like @Main that automatically generate main methods 
 - [Test](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/main/test/com/intellij/advancedExpressionFolding/MainAnnotationCompletionContributorTest.kt)
 - [Documentation](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/wiki/PseudoAnnotations)
 
+## overrideHide
+### Hide @Override annotations
+Hides @Override annotations to reduce visual clutter and focus on method implementation.
+- [Example](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/main/examples/data/OverrideHideTestData.java)
+- [Folded](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/main/folded/OverrideHideTestData-folded.java)
+
+## suppressWarningsHide
+### Hide @SuppressWarnings annotations on methods
+Hides @SuppressWarnings annotations on methods to reduce visual clutter. Currently implemented only for methods.
+- [Example](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/main/examples/data/SuppressWarningsHideTestData.java)
+- [Folded](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/main/folded/SuppressWarningsHideTestData-folded.java)
+
 ## experimental
 ### Experimental features
 Various experimental features for advanced code folding.
