@@ -1,0 +1,243 @@
+= AsciiDoc Feature Showcase
+Mateusz Maintainer <maintainer@example.com>
+:revnumber: 1.0
+:revdate: 2024-05-01
+:toc:
+:toclevels: 4
+:sectnums:
+:sectnumlevels: 3
+:project-name: Advanced Expression Folding
+:imagesdir: ./images
+:source-highlighter: rouge
+:icons: font
+
+[abstract]
+This sample document demonstrates a broad selection of AsciiDoc features for the {project-name} documentation toolkit.
+
+== Getting Started
+AsciiDoc lets you write *bold*, _italic_, `monospace`, [small]#small#, and ^superscript^ or ~subscript~ text, even combining them like *_emphasized bold_*. You can also insert inline macros such as link:https://docs.asciidoctor.org/[AsciiDoctor Documentation], mailto:docs@example.com[Send us a note], or xref:advanced-blocks[Jump ahead] to another section.footnote:[Inline footnotes keep tangents close at hand.]
+
+A normal paragraph is separated by blank lines. Use the + symbol at the end of a line to continue a paragraph without a blank line.
++
+Like this line.
+
+[quote, Ada Lovelace]
+____
+That brain of mine is something more than merely mortal; as time will show.
+____
+
+NOTE: Attribute references (such as `{project-name}`) keep values consistent across the document.
+
+TIP: Short tips can be delivered with built-in admonitions.
+
+IMPORTANT: You can nest admonitions with blocks for additional emphasis.
+
+WARNING: Some features rely on extensions provided by your processor.
+
+CAUTION: Double-check the processor configuration before publishing.
+
+== Lists and Blocks
+
+. Ordered list item
+.. Nested ordered item
+... Third-level item
+. Second item
+
+* Unordered item
+** Nested unordered item
+*** Third level nested
+* Another unordered item
+
+[lowergreek]
+. alpha item
+. beta item
+. gamma item
+
+[role="compact"]
+* [x] Checked task
+* [ ] Unchecked task
+
+Term:: Description list item with `inline code`.
+Another term:: You can include paragraphs in description list items.
++
+Continuation paragraphs belong to the previous list item.
+
+[%collapsible]
+====
+This is an example block with an optional title and custom role that can be toggled.
+====
+
+.Sidebar Title
+****
+Sidebars highlight supporting material or definitions.
+****
+
+[example]
+====
+This example block can contain multiple paragraphs, code, or other blocks.
+====
+
+== Tables and Delimited Blocks
+
+[%autowidth,options="header"]
+|===
+|Feature | Syntax | Notes
+
+|Admonition
+|`NOTE: ...`
+|Built-in callouts for highlighting context.
+
+|Table
+|`|===`
+|Supports header rows, column/row spans, and formatting.
+
+|Passthrough
+|`++++`
+|Inject raw HTML or other markup.
+|===
+
+[cols="1,2",grid="rows",frame="topbot"]
+|===
+|Attribute | Value
+
+|Project Name
+|{project-name}
+
+|Revision
+|{revnumber}
+|===
+
+++++
+<div class="passthrough">Raw HTML passthrough content.</div>
+++++
+
+== Code, Callouts, and Literals
+
+[source,python]
+----
+import math  # <1>
+
+def hypotenuse(a, b):
+    """Compute hypotenuse using the Pythagorean theorem."""
+    return math.sqrt(a ** 2 + b ** 2)
+
+print(hypotenuse(3, 4))  # <2>
+----
+<1> Standard library import
+<2> Output: 5.0
+
+[source,console]
+----
+$ asciidoctor AsciiDoc-Feature-Demo.adoc
+----
+
+.literal
+....
+This is a literal block. Whitespace
+and formatting are preserved verbatim.
+....
+
+`Monospaced phrases` inline keep code voice inside paragraphs.
+
+== Images and Media
+
+// Image reference (file may be illustrative only).
+image::diagram.png[Sample Diagram,align=center,width=50%]
+
+video::sample-video.mp4[options="autoplay,loop"]
+
+audio::sample-audio.mp3[]
+
+== Advanced Inline Features
+
+stem:[E = mc^2]
+
+latexmath:[\int_a^b f(x)\,dx]
+
+pass:[<span class="highlight">Passthrough inline HTML</span>]
+
+^super^ and ~sub~ can be combined with other formatting like *^Super Bold^*.
+
+== Document Navigation
+
+[[advanced-blocks]]
+=== Advanced Blocks
+
+You can cross reference sections using anchors like <<advanced-blocks>> to point right back here.
+
+[cols="3"]
+|===
+|Built-in macros | Example | Result
+
+|xref
+|`xref:advanced-blocks[]`
+|Creates a hyperlink to the anchored section.
+
+|link
+|`link:https://example.com[]`
+|External hyperlink.
+
+|anchor
+|`[[anchor-id]]`
+|Creates a target for cross references.
+|===
+
+== Conditionals and Attributes
+
+:level: intermediate
+
+ifdef::level[]
+This content is shown because the `level` attribute is defined.
+endif::level[]
+
+ifndef::undefined-flag[]
+This content is shown because `undefined-flag` is not set.
+endif::undefined-flag[]
+
+[subs="macros"]
+++++
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Article", "name": "AsciiDoc Feature Showcase"}
+</script>
+++++
+
+== Footnotes and Bibliography
+
+You can insert multiple footnotes in a single line.footnote:[First footnote]footnote:second[Named footnotes help identify their meaning.]
+
+[bibliography]
+- [[[asciidoc]]] AsciiDoc User Guide:: Comprehensive guide to AsciiDoc syntax and features.
+- [[[asciidoctor]]] Asciidoctor Documentation:: Reference for the Asciidoctor processor.
+
+== Index and Appendices
+
+indexterm:[AsciiDoc]
+indexterm2:[features, showcase]
+
+[appendix]
+== Appendix A: Glossary
+
+AsciiDoc:: A plain-text markup language for writing technical documentation.
+Attribute:: Name/value pair used for substitution.
+
+[appendix]
+== Appendix B: Sample Configuration
+
+[source,yaml]
+----
+# Sample Asciidoctor configuration
+safe: unsafe
+base_dir: .
+backend: html5
+----
+
+== Revision History
+
+[cols="1,1,3",options="header"]
+|===
+|Version | Date | Notes
+
+|{revnumber}
+|{revdate}
+|Initial publication of the {project-name} AsciiDoc feature showcase.
+|===
