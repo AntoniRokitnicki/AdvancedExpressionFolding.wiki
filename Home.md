@@ -129,6 +129,12 @@ Applies folding to log statements.
 - [Folded](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/main/folded/LogBrackets-folded.java)
 - [Documentation](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/wiki/Log-brackets-folding)
 
+## logFoldingTextBlocks
+### Log folding for Java text blocks
+Extends log statement folding to Java text blocks so multi-line log messages collapse consistently with single-line strings.
+- [Example](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/main/examples/data/LogFoldingTextBlocksTestData.java)
+- [Folded](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/main/folded/LogFoldingTextBlocksTestData-folded.java)
+
 ## fieldShift
 ### Field initialization and builder patterns
 Transforms field initialization and builder patterns into more concise syntax.
@@ -175,14 +181,14 @@ Removes semicolons in read-only files.
 - [Folded](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/main/folded/SemicolonTestData-folded.java)
 
 ## const
-### Simplify * static final to const
-Represents static final fields as constants.
+### Simplify static final fields into const declarations
+Converts eligible `static final` fields into concise Kotlin-style `const` (or `econst` for enum constants) declarations and hides redundant type information where possible.
 - [Example](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/main/examples/data/ConstTestData.java)
 - [Folded](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/main/folded/ConstTestData-folded.java)
 
 ## nullable
-### Simplify @NotNull to Type!! and @Nullable to Type
-Represents @NotNull and @Nullable annotations using Kotlin-style syntax.
+### Collapse nullability annotations to Kotlin suffixes
+Replaces `@NotNull`/`@Nonnull` and `@Nullable` annotations with the Kotlin-style `!!` and `?` suffixes and folds matching `Preconditions.checkNotNull` patterns into readable guard clauses.
 - [Annotations Example](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/main/examples/data/NullableAnnotationTestData.java)
 - [Annotations Folded](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/main/folded/NullableAnnotationTestData-folded.java)
 - [checkNotNull Example](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/blob/main/examples/data/NullableAnnotationCheckNotNullTestData.java)
