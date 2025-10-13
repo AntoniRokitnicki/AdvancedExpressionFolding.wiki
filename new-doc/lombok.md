@@ -1,6 +1,6 @@
 new video:
 [Lombok](https://www.youtube.com/watch?v=u938oDp7Vuk)
-![LombokNagraniezekranu2024-09-29o15 20 26-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/7d2bdcf7-15ad-45a2-9aad-1f596443c4d7)
+![Animated overview of Lombok folding support](https://github.com/user-attachments/assets/7d2bdcf7-15ad-45a2-9aad-1f596443c4d7)
 
 
 

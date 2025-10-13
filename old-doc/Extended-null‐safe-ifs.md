@@ -1,19 +1,19 @@
 [video](https://www.youtube.com/watch?v=zvpvhn7ISAw)
 
 
-![Screenshot 2024-03-10 at 15 29 14](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/assets/3055326/56aa2dbb-0aa1-4143-a296-801ffb0668cd)
+![Null-safe if folding showcased on chained access](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/assets/3055326/56aa2dbb-0aa1-4143-a296-801ffb0668cd)
 
 
 ## example Structural Searches
 
 `$Instance$ != null && $Instance$.$MethodCall$() != null`
 
-![Screenshot 2024-02-22 at 17 04 37](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/assets/3055326/ce93188e-72bf-4a5b-8bff-cc6fb8fb3c76)
+![Structural search template for null-safe guard with method call](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/assets/3055326/ce93188e-72bf-4a5b-8bff-cc6fb8fb3c76)
 
 
 `$Instance$ != null && $Instance$.$MethodCall$()`
 
-![Screenshot 2024-02-22 at 17 08 09](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/assets/3055326/3eb6192c-b69e-4841-b28f-8edae3a95636)
+![Structural search template for null-check followed by usage](https://github.com/AntoniRokitnicki/AdvancedExpressionFolding/assets/3055326/3eb6192c-b69e-4841-b28f-8edae3a95636)
 
 
 ## example
