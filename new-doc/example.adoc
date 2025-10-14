@@ -1,0 +1,29 @@
+= AsciiDoc example
+Antoni Rokitnicki <antonirokitnicki@example.com>
+
+:toc:
+:icons: font
+
+== Variables and Attributes
+
+AsciiDoc supports document attributes like {author} and {revnumber}, usable throughout the file.
+
+== Cross References
+
+You can refer to <<_variables_and_attributes>> by anchor name, no manual HTML.
+
+== Admonitions
+
+NOTE: This renders with an icon and block styling.
+WARNING: GitHub Wiki strips JS/CSS but still shows styled admonitions.
+
+== Source Code Blocks with Language Label
+
+[source,kotlin]
+----
+fun main() {
+    println("Hello AsciiDoc!")
+}
+----
+
+Not possible in Markdown: document attributes ({author}), automatic cross-references, and semantic admonitions (NOTE, WARNING).
