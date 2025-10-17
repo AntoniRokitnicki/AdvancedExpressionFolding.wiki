@@ -75,3 +75,54 @@ public class Person {
 - The generated main method is fully functional and can be run immediately
 - Only works when `pseudoAnnotations` setting is enabled
 - Designed for rapid prototyping and testing
+
+### @Loggable
+
+Adds lightweight entry and exit tracing around a method (or every method in a class) using `System.out.println`.
+
+#### How it works:
+1. **Completion trigger**: Type `@Loggable` on top of a method or class to see the completion proposal
+2. **Toggle behavior**: Selecting `@Loggable` inserts logging; invoking the completion again removes the generated statements
+3. **Entry message**: Prepends the first statement with `System.out.println("Entering <Class>.<method> …")`
+4. **Exit message**: Appends `System.out.println("Exiting <Class>.<method>")` before every return (and at the end if no explicit return exists)
+5. **Parameters**: Includes `name=value` pairs for every argument in the entry message
+6. **Class-level usage**: Applying `@Loggable` to a class walks all inner classes, constructors, and methods, toggling logging for each
+
+#### Code example:
+```java
+public class Calculator {
+    @Loggable
+    public int add(int left, int right) {
+        return left + right;
+    }
+}
+```
+
+After accepting the completion:
+```java
+public class Calculator {
+    public int add(int left, int right) {
+        System.out.println("Entering Calculator.add" + " with args: " + "left=" + left + ", " + "right=" + right);
+        System.out.println("Exiting Calculator.add");
+        return left + right;
+    }
+}
+```
+
+### @TracingLoggable
+
+Generates debugger log breakpoints instead of code so you can trace execution without modifying source.
+
+#### How it works:
+1. **Completion trigger**: Type `@TracingLoggable` above a method or class
+2. **Breakpoint toggle**: Selecting the completion drops log-only breakpoints at the method entry (and directly before exit statements); invoking it again removes them
+3. **Log message**: Uses the same `Entering/Exiting <Class>.<method>` format as `@Loggable`, including parameter values
+4. **No suspension**: Breakpoints log messages with `SuspendPolicy.NONE`, so execution keeps running
+5. **Class-level usage**: `@TracingLoggable` visits every method/constructor in the class hierarchy, creating or removing tracing breakpoints in bulk
+6. **Cleanup guard**: If manual debugger log breakpoints already exist for the same method signature, the completion removes them instead of duplicating entries
+
+#### Debugger example:
+```
+Log Message: "Entering Service.process with args: request=OrderRequest{id=42}"
+Log Message: "Exiting Service.process"
+```
